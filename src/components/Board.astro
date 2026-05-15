@@ -1,9 +1,10 @@
 ---
 import "../styles/global.css";
-
 ---
 
 <script src="../scripts/board.js"></script>
+
+<h1 class="game-title">3 in Line</h1>
 
 <section id="board">
 	<div class="cell"></div>
@@ -17,8 +18,15 @@ import "../styles/global.css";
 	<div class="cell"></div>
 </section>
 
-<section class="m-20 justify-center items-center flex flex-col">
-	<p class="text-center font-bold">user turn: <span id="player">X</span></p>
-	<button id="reset" class="bg-blue-500 text-white px-4 py-2 rounded mt-4">Reset Game</button>
+<section class="game-info">
+	<p class="turn-display">Turno del jugador: <span id="player" class="player-x">X</span></p>
+	<button id="reset">Reiniciar</button>
 </section>
-	
+
+<div id="game-modal" class="modal-overlay" aria-hidden="true">
+	<div class="modal-card" id="modal-card">
+		<p class="modal-label" id="modal-label">Jugador</p>
+		<h2 class="modal-title" id="modal-title">¡Has ganado!</h2>
+		<button class="modal-btn" id="modal-btn">Jugar de nuevo</button>
+	</div>
+</div>
